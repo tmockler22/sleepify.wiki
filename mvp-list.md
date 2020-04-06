@@ -1,0 +1,20 @@
+- New account creation, login, and guest/demo login
+- Playlist CRUD
+- Media Player
+  - Play, Stop, Pause, Next, Previous
+  - Repeat, Shuffle
+  - Dynamic volume slider
+  - Move to different parts of the song
+  - Continuous play while navigating site
+- Search
+- Following playlists/ Liking songs
+- A production README (NB: check out the sample production README)
+- Hosting on Heroku
+
+- Bonus:
+  - Popular Tracks
+  - Recommendations
+  - OAuth
+  - Friending users
+  - Explore Page
+  - Radio (shuffle play)
